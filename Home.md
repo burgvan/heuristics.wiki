@@ -1,16 +1,17 @@
 #Research and ideas of Heuristics Evaluation
 
 #####Table of Contents
+* [Overview](#)
 * [How to conduct a heuristic evaluation](#)
 * [A checklist](#)
 * [Examples](#)
-* [Hybrid approach: HE and CW](#)
+* [Presenting the results](#)
 
 ## How to conduct a heuristic evaluation
 ###1. Define the scope
 <p>Identify exactly what needs to be inspected. Providing tasks for the evaluators to perform to uncover usability issues would be effective.</p>
 
-Examples of tasks:
+Examples of a task:
 
 
 ###2. Know the users
@@ -43,3 +44,13 @@ Examples of tasks:
 <p>Questions to consider while completing the tasks:</p>
 1. Will the user know what to do at this step?
 2. If the user does the right thing, will they know that they did the right thing, and are making progress towards their goal?
+
+The benefits of combining both approaches (heuristic evaluation and cognitive walk-through) http://www.measuringu.com/blog/he-cw.php
+
+Evaluators can also explore and inspect beyond the predefined tasks.
+
+##5. Examples
+
+Heuristic evaluation template I made:
+https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-gallery-layouts#mobile-centre-heuristic-evaluation-template
+
