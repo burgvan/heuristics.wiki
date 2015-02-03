@@ -4,6 +4,7 @@
 * [How to conduct a heuristic evaluation](#)
 * [A checklist](#)
 * [Examples](#)
+* [Hybrid approach: HE and CW](#)
 
 ## How to conduct a heuristic evaluation
 ###1. Define the scope
@@ -37,3 +38,8 @@ Examples of tasks:
 **Help users recognize, diagnose, and recover from errors**: Explain the error in a friendly voice and suggest further actions to recover from the error. Never let your user feel frustrated.
 
 **Help and documentation**: Make sure to have all important information and FAQ in place.
+
+###4. Evaluate the user interface in a cognitive walk-through
+<p>Questions to consider while completing the tasks:</p>
+1. Will the user know what to do at this step?
+2. If the user does the right thing, will they know that they did the right thing, and are making progress towards their goal?
