@@ -1,16 +1,49 @@
 #Research and ideas of Heuristics Evaluation
 
-Table of Contents
+#####Table of Contents
 * [How to conduct a heuristic evaluation](#)
 * [A checklist](#)
 * [Examples](#)
 
 ## How to conduct a heuristic evaluation
 ###1. Define the scope
-<p>Identify exactly what needs to be inspected.</p>
+<p>Identify exactly what needs to be inspected. Providing tasks for the evaluators to perform to uncover usability issues would be effective.</p>
+
+Examples of tasks:
+
 
 ###2. Know the users
 <p>Evaluators need to understand who the intended user is while they inspect the interface.</p>
 
 ###3. Decide on the set of heuristics
 ![usability heuristics](http://designmodo.com/wp-content/uploads/2014/10/10-heuristics.png)
+
+**Visibility of system status** 
+Users should always feel in control of the situation and be informed of what is going on. E.g. is the page still loading or it’s done?
+
+**Match between system and the real world**
+Every element of the interface should be consistent with user expectations and intuitive behavior. E.g. an envelope icon shouldn’t stand for add-to-bag action.
+
+**User control and freedom**
+Make your user feel at ease and confident by providing “emergency exits” and alternative routes.
+
+**Consistency and standards** 
+Be consistent in everything (design elements, microcopy, etc). Make sure the same button doesn’t perform different actions.
+
+**Error prevention** 
+Do your best to keep users from making a mistake. Eliminate any interface element that may cause confusion and lead to an error.
+
+**Recognition rather than recall**
+Never rely on user’s memory.
+
+**Flexibility and efficiency of use** 
+The interface must be easy to navigate and shouldn’t require too much effort on user’s side.
+
+**Aesthetic and minimalist design** 
+Have less clutter and more focus on the content.
+
+**Help users recognize, diagnose, and recover from errors** 
+Explain the error in a friendly voice and suggest further actions to recover from the error. Never let your user feel frustrated.
+
+**Help and documentation** 
+Make sure to have all important information and FAQ in place.
