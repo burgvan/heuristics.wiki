@@ -6,6 +6,7 @@
 * [A checklist](#)
 * [Examples](#)
 * [Presenting the results](#)
+* [Resources]
 
 ## Overview
 <p>The purpose of a heuristic evaluation on Jacob Nielson's 10 design principles is to provide immediate usability feedback, proper implementation and developmental guidance. For effective feedback, 3 usability experts are required to perform the evaluation.</p>
@@ -18,6 +19,7 @@
 1. Using a goal-task-action-model for evaluators to perform to uncover usability issues
 2. Screen-by-screen analysis
 3. Following prescribed user journeys
+
 
 ###2. Know the users
 <p>Evaluators need to understand who the intended user is while they inspect the interface.</p>
@@ -67,11 +69,18 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 
 * Have a short list of usability issues tied to heuristic rules from most important to least important according to severity ratings.
 ⋅⋅⋅Using traffic-light taxonomy:
-⋅⋅⋅⋅⋅Green = positive
-⋅⋅⋅⋅⋅Yellow = minor problem
+   *Green = positive
+   *Yellow = minor problem
    *Orange = serious problem
    *Red = critical problem
 * List of positive findings
 * Provide recommendations 
 * Relate observations and recommendations to screen captures
+* Executive summary 
 
+## Resources
+http://www.uxmatters.com/mt/archives/2014/06/an-overview-of-expert-heuristic-evaluations.php
+
+http://www.measuringu.com/blog/he-cw.php
+
+http://www.usabilitybok.org/heuristic-walkthrough
