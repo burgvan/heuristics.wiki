@@ -18,11 +18,9 @@ Examples of tasks:
 ###3. Decide on the set of heuristics
 ![usability heuristics](http://designmodo.com/wp-content/uploads/2014/10/10-heuristics.png)
 
-**Visibility of system status** 
-Users should always feel in control of the situation and be informed of what is going on. E.g. is the page still loading or it’s done?
+**Visibility of system status**: Users should always feel in control of the situation and be informed of what is going on. E.g. is the page still loading or it’s done?
 
-**Match between system and the real world**
-Every element of the interface should be consistent with user expectations and intuitive behavior. E.g. an envelope icon shouldn’t stand for add-to-bag action.
+**Match between system and the real world**:Every element of the interface should be consistent with user expectations and intuitive behavior. E.g. an envelope icon shouldn’t stand for add-to-bag action.
 
 **User control and freedom**
 Make your user feel at ease and confident by providing “emergency exits” and alternative routes.
