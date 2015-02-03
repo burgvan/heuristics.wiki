@@ -7,6 +7,9 @@
 * [Examples](#)
 * [Presenting the results](#)
 
+## Overview
+<p>The purpose of a heuristic evaluation is to provide immediate usability feedback, proper implementation and developmental guidance. For effective feedback, 3 usability experts are required to perform the evaluation.</p>
+
 ## How to conduct a heuristic evaluation
 ###1. Define the scope
 <p>Identify exactly what needs to be inspected. Providing tasks for the evaluators to perform to uncover usability issues would be effective.</p>
@@ -49,8 +52,17 @@ The benefits of combining both approaches (heuristic evaluation and cognitive wa
 
 Evaluators can also explore and inspect beyond the predefined tasks.
 
-##5. Examples
 
-Heuristic evaluation template I made:
+## Checklist
+
+## Examples
+1. Heuristic evaluation template I made:
 https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-gallery-layouts#mobile-centre-heuristic-evaluation-template
 
+2.
+
+## Presenting the results
+
+* Have a short list of usability issues tied to heuristic rules from most important to least important according to severity ratings.
+* List of positive findings
+* Provide recommendations 
