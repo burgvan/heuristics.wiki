@@ -8,7 +8,7 @@
 * [Presenting the results](#)
 
 ## Overview
-<p>The purpose of a heuristic evaluation is to provide immediate usability feedback, proper implementation and developmental guidance. For effective feedback, 3 usability experts are required to perform the evaluation.</p>
+<p>The purpose of a heuristic evaluation on main design principles is to provide immediate usability feedback, proper implementation and developmental guidance. For effective feedback, 3 usability experts are required to perform the evaluation.</p>
 
 ## How to conduct a heuristic evaluation
 ###1. Define the scope
@@ -66,3 +66,4 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 * Have a short list of usability issues tied to heuristic rules from most important to least important according to severity ratings.
 * List of positive findings
 * Provide recommendations 
+* Include screen captures for observations and recommendations
