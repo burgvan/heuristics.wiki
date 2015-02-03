@@ -19,6 +19,7 @@
 1. Using a goal-task-action-model for evaluators to perform to uncover usability issues
 2. Screen-by-screen analysis
 3. Following prescribed user journeys
+4. Heuristic walkthrough (combination of goal-task-action model and screen-by-screen analysis)
 
 
 ###2. Know the users
