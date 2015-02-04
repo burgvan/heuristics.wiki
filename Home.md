@@ -51,17 +51,21 @@
 
 **Help and documentation**: Make sure to have all important information and FAQ in place.
 
-###4. Evaluate the user interface
+###4. Evaluate the user interface (hybrid approach)
 <p>Questions to consider while completing the tasks:</p>
 1. Will the user know what to do at this step?
-2. If the user does the right thing, will they know that they did the right thing, and are making progress towards their goal?
+2. Will the user be able to carry out the required action?
+3. If the user does the right thing, will they know that they did the right thing, and are making progress towards their goal?
 
 The benefits of combining both approaches (heuristic evaluation and cognitive walk-through) http://www.measuringu.com/blog/he-cw.php
+
 Evaluators can also explore and inspect beyond the predefined tasks.
 
 
 ## Checklist
-Having a checklist of sections or components that will be evaluated
+Having a checklist of sections or components that will be evaluated can be helpful to keep track.
+
+https://github.com/wet-boew/wet-boew-styleguide/issues/18
 
 ## Examples
 1. Heuristic evaluation template I made:
@@ -71,6 +75,7 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 
 ## Presenting the results
 
+* Executive summary
 * A short list of usability issues tied to heuristic principles rated from most important to least important according to severity ratings and estimated impact on user performance or acceptance.
 ⋅⋅⋅Using traffic-light taxonomy:
    *Green = positive
@@ -80,11 +85,27 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 * List of positive findings
 * Provide recommendations 
 * Relate observations and recommendations to screen captures
-* Executive summary 
+
+Examples:
+http://www.u-cwebs.com/usability/scorecardsample.pdf 
+
+http://www.adamatorres.com/docs/Portfolio/Projects/syntax20/Syntax2.0_Heuristic_Evaluation.pdf
 
 ## Resources
+Usability Evaluation Questions: http://wiki.fluidproject.org/display/fluid/Usability+Evaluation+Questions
+
+http://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/
+
+Shneiderman's 8 Golden Rules of Interface Design:
+http://faculty.washington.edu/jtenenbg/courses/360/f04/sessions/schneidermanGoldenRules.html
+
 http://www.uxmatters.com/mt/archives/2014/06/an-overview-of-expert-heuristic-evaluations.php
 
 http://www.measuringu.com/blog/he-cw.php
 
 http://www.usabilitybok.org/heuristic-walkthrough
+
+http://wiki.fluidproject.org/display/fluid/UX+Walkthrough+Protocols+and+Checklists
+
+http://wiki.fluidproject.org/display/fluid/Cognitive+Walkthrough
+
