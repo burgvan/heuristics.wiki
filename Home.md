@@ -78,6 +78,8 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 
 2. Heuristic cognitive walk-through: http://www.userfocus.co.uk/articles/cogwalk.html
 
+3. PDF, pg. 188 for a detailed example: http://www.ics.uci.edu/~redmiles/ics203b-SQ05/papers/Whartonetal99.pdf
+
 ## Presenting the results
 
 * Executive summary
