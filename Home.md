@@ -57,6 +57,8 @@
 <p>Questions to consider while completing the tasks:</p>
 1. Will the user know what to do at this step?
 2. Will the user be able to carry out the required action?
+4. Will the user associate the correct action with the effect
+that user is trying to achieve?
 3. If the user does the right thing, will they know that they did the right thing, and are making progress towards their goal?
 
 The benefits of combining both approaches (heuristic evaluation and cognitive walk-through) http://www.measuringu.com/blog/he-cw.php
@@ -73,7 +75,7 @@ https://github.com/wet-boew/wet-boew-styleguide/issues/18
 1. Heuristic evaluation template I made:
 https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-gallery-layouts#mobile-centre-heuristic-evaluation-template
 
-2.
+2. Heuristic cognitive walk-through: http://www.userfocus.co.uk/articles/cogwalk.html
 
 ## Presenting the results
 
