@@ -6,12 +6,16 @@
 * [A checklist](#)
 * [Examples](#)
 * [Presenting the results](#)
-* [Resources]
+* [Resources](#)
 
 ## Overview
-<p>The purpose of a heuristic evaluation on Jacob Nielson's 10 design principles is to provide immediate usability feedback, proper implementation and developmental guidance. For effective feedback, 3 usability experts are required to perform the evaluation.</p>
+<p>Heuristic evaluation is a usability inspection method that identifies usability problems in the user interface. The heuristics are Jacob Nielson's usability and design principles. This purpose is to provide immediate usability feedback, proper implementation and developmental guidance. Using heuristic evaluation prior to user testing will reduce the number and severity of design errors discovered by users.</p>
 
-## How to conduct a heuristic evaluation
+<p>For effective feedback, 3 usability experts are required to perform the evaluation. Evaluations can also be done in a group.</p>
+
+<p>Most heuristic evaluations can be accomplished in 2 days.</p>
+
+##How to conduct a heuristic evaluation
 ###1. Define the scope
 <p>Identify exactly what needs to be inspected.</p>
 <p>Some common practices</p>:
@@ -20,7 +24,6 @@
 2. Screen-by-screen analysis
 3. Following prescribed user journeys
 4. Heuristic walkthrough (combination of goal-task-action model and screen-by-screen analysis)
-
 
 ###2. Know the users
 <p>Evaluators need to understand who the intended user is while they inspect the interface.</p>
@@ -48,17 +51,17 @@
 
 **Help and documentation**: Make sure to have all important information and FAQ in place.
 
-###4. Evaluate the user interface in a cognitive walk-through
+###4. Evaluate the user interface
 <p>Questions to consider while completing the tasks:</p>
 1. Will the user know what to do at this step?
 2. If the user does the right thing, will they know that they did the right thing, and are making progress towards their goal?
 
 The benefits of combining both approaches (heuristic evaluation and cognitive walk-through) http://www.measuringu.com/blog/he-cw.php
-
 Evaluators can also explore and inspect beyond the predefined tasks.
 
 
 ## Checklist
+Having a checklist of sections or components that will be evaluated
 
 ## Examples
 1. Heuristic evaluation template I made:
@@ -68,7 +71,7 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 
 ## Presenting the results
 
-* Have a short list of usability issues tied to heuristic rules from most important to least important according to severity ratings.
+* A short list of usability issues tied to heuristic principles rated from most important to least important according to severity ratings and estimated impact on user performance or acceptance.
 ⋅⋅⋅Using traffic-light taxonomy:
    *Green = positive
    *Yellow = minor problem
