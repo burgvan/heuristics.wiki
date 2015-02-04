@@ -54,7 +54,8 @@
 **Help and documentation**: Make sure to have all important information and FAQ in place.
 
 ###4. Evaluate the user interface (hybrid approach)
-<p>Questions to consider while completing the tasks:</p>
+<p>Listing a path of actions to complete a task to follow as you evaluate.</p>
+<p>Questions to consider while completing the each task/scenario:</p>
 1. Will the user know what to do at this step?
 2. Will the user be able to carry out the required action?
 4. Will the user associate the correct action with the effect
@@ -96,6 +97,8 @@ http://www.u-cwebs.com/usability/scorecardsample.pdf
 http://www.joonhwan.com/courses/creative2013/622-HeuristicEval.pdf
 
 http://www.adamatorres.com/docs/Portfolio/Projects/syntax20/Syntax2.0_Heuristic_Evaluation.pdf
+
+https://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&cad=rja&uact=8&ved=0CC8QFjADOAo&url=http%3A%2F%2Fwww.whysel.com%2Fpratt%2Fux%2FSample-Heuristic-Evaluation.doc&ei=HUjSVJ_ZHYGJNo3Mg_gM&usg=AFQjCNHPMkUpBwPqGy5jcGw8VyzRAap37w&sig2=63tAyJ9RFJ9g5IvI0SP5xA&bvm=bv.85076809,d.eXY
 
 
 ## Resources
