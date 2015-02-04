@@ -25,6 +25,8 @@
 3. Following prescribed user journeys
 4. Heuristic walkthrough (combination of goal-task-action model and screen-by-screen analysis)
 
+
+
 ###2. Know the users
 <p>Evaluators need to understand who the intended user is while they inspect the interface.</p>
 
@@ -89,7 +91,10 @@ https://github.com/burgvan/wet-boew/wiki/Heuristic-Evaluations-for-Canada.ca's-g
 Examples:
 http://www.u-cwebs.com/usability/scorecardsample.pdf 
 
+http://www.joonhwan.com/courses/creative2013/622-HeuristicEval.pdf
+
 http://www.adamatorres.com/docs/Portfolio/Projects/syntax20/Syntax2.0_Heuristic_Evaluation.pdf
+
 
 ## Resources
 Usability Evaluation Questions: http://wiki.fluidproject.org/display/fluid/Usability+Evaluation+Questions
