@@ -55,7 +55,7 @@
 
 ###4. Evaluate the user interface (hybrid approach)
 <p>Listing a path of actions to complete a task to follow as you evaluate.</p>
-<p>Questions to consider while completing the each task/scenario:</p>
+<p>Questions to consider while completing the each task:</p>
 1. Will the user know what to do at this step?
 2. Will the user be able to carry out the required action?
 4. Will the user associate the correct action with the effect
